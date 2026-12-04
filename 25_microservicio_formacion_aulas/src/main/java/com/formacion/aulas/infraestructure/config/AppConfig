@@ -1,0 +1,12 @@
+package main.java.com.formacion.aulas.infraestructure.config;
+
+
+@Configuration
+public class AppConfig {
+
+    @Bean
+    public ProfesorUseCase profesorUseCase(ProfesorRepository profesorRepository) {
+        return new ProfesorService(profesorRepository);
+    }
+
+}
